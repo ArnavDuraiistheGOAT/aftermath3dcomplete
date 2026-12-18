@@ -8,6 +8,7 @@ import HouseKit, { useKitAvailable } from "@/components/HouseKit";
 import * as THREE from "three";
 import { Neighborhood, House, roofMesh, debrisField, lidarPoints } from "@/data/neighborhoodPacks";
 import { HouseAnalysis, TIER_COLOR } from "@/lib/mlCostModel";
+import SceneGraphicsUpgrade from "@/components/SceneGraphicsUpgrade";
 
 export type ViewMode = "mesh" | "heatmap" | "xray";
 
