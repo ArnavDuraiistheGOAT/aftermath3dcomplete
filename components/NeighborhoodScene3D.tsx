@@ -194,6 +194,7 @@ export default function NeighborhoodScene3D({ nbhd, houses, analysis, viewMode, 
       {nbhd.roads.map((r, i) => (
         <mesh key={i} rotation-x={-Math.PI / 2} position={[r.x, 0.03, r.z]} receiveShadow><planeGeometry args={[r.w, r.d]} /><meshStandardMaterial color="#6b7280" roughness={0.95} map={sceneTextures().asphalt} /></mesh>
       ))}
+      <SceneGraphicsUpgrade nbhd={nbhd} />
       {nbhd.trees.map((tr, i) => {
         const burnt = nbhd.hazard === "wildfire" && t > 0.5;
         const down = nbhd.hazard === "tornado" && t > 0.6 && i % 3 === 0;
